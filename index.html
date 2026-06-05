@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cinema Interativo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo">Cinema Interativo</h1>
+        <p id="hora"></p>
+    </header>
+
+    <div class="container">
+
+        <div class="card" id="filmeCard">
+            <img src="https://picsum.photos/300/200" alt="Filme">
+            <h2 id="nomeFilme">Filme Misterioso</h2>
+            <p id="descricao">
+                Clique no botão para descobrir um novo filme.
+            </p>
+
+            <button id="btnTrocar">
+                Trocar Filme
+            </button>
+        </div>
+
+        <div class="pesquisa">
+
+            
+            <input
+                type="text"
+                id="campoPesquisa"
+                placeholder="Digite seu filme favorito">
+        </div>
+
+<div id="resultadoPesquisa" class="cards-filmes">
+
+    <div class="mini-card" data-filme="Vingadores Guerra Infinita">
+        <h3>Vingadores Guerra Infinita</h3>
+    </div>
+
+    <div class="mini-card" data-filme="Vingadores Ultimato">
+        <h3>Vingadores Ultimato</h3>
+    </div>
+
+    <div class="mini-card" data-filme="Avatar">
+        <h3>Avatar</h3>
+    </div>
+
+    <div class="mini-card" data-filme="Interestelar">
+        <h3>Interestelar</h3>
+    </div>
+
+    <div class="mini-card" data-filme="Star Wars">
+        <h3>Star Wars</h3>
+    </div>
+
+    <div class="mini-card" data-filme="Liga da Justiça">
+        <h3>Liga da Justiça</h3>
+    </div>
+
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
